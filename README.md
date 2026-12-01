@@ -46,6 +46,7 @@
 - [x] MVP: 이동, 먹이, 충돌, 점수·시간 표시, Play / Retry / Exit
 - [x] 2차: 최고 점수 localStorage 저장, 속도 증가
 - [x] 3차: 난이도 선택, 난이도별 먹이 개수, 시간 먹이
+- [x] 4차: 키보드 메뉴 조작, 머리 방향 눈 표시
 
 ## 기술 스택
 - HTML + CSS + JavaScript (ES6+) 3파일

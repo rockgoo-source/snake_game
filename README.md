@@ -59,7 +59,6 @@ index.html   화면 구조 (HUD, 캔버스, 오버레이)
 style.css    스타일
 game.js      게임 로직과 렌더링
 PRD.md       요구사항 문서
-3rd_plan.md  3차 구현 계획
 CLAUDE.md    프로젝트 작업 규칙
 ```
 
